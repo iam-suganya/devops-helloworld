@@ -8,4 +8,4 @@ echo "This is running in a build step and it shows changes"
 SUM=$((FIRSTNUMBER + SECONDNUMBER))
 echo "$SUM"
 echo "Making changes after first build"
-echo " Making changes again"
+echo " Making 2nd change again"
